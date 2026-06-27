@@ -1,0 +1,101 @@
+{
+    "_id": "61601564baa771e302f589c0",
+    "code": "1STPRIMFMF",
+    "address": "Head Office",
+    "annualized_eps": 1.28,
+    "audited_original_continous_operation_eps": -3.45,
+    "audited_original_continous_operation_nav": 9.13,
+    "audited_profit_for_the_year_mn": -68.93,
+    "audited_profit_from_continuing_operations_mn": -68.93,
+    "audited_total_comprehensive_income_for_the_year_mn": -68.93,
+    "authorized_capital_in_mn": 0,
+    "company_email": "+88028300416",
+    "company_name": " Prime Finance First Mutual Fund",
+    "company_secretary_cell": "Shashawta Kumar Saha",
+    "company_secretary_email": "+8802 8300409",
+    "company_secretary_name": "https://icbamcl.gov.bd/",
+    "company_web": "info@icbamcl.gov.bd",
+    "contact_phone": "N/A",
+    "last_agm_held": "1970-01-01T00:00:00.000Z",
+    "last_cash_dividend_amount": 10,
+    "last_cash_dividend_year": 2023,
+    "last_stock_dividend_amount": 0,
+    "last_stock_dividend_year": 0,
+    "long_term_loan_mn": 0,
+    "other_income_in_mn": 0,
+    "outstanding_securities": 20000000,
+    "paidup_capital_in_mn": 200,
+    "present_loan_status_as_on": "2024-12-30T18:00:00.000Z",
+    "quarter_ending_on": "2026-03-30T18:00:00.000Z",
+    "quarter_name": "Q1",
+    "quaterly_eps_basic": 0.49,
+    "quaterly_profit_for_the_period_mn": 0,
+    "quaterly_revenue_mn": 0,
+    "reserve_surplus_in_mn": -32.7,
+    "sector": "Mutual Funds",
+    "share_holding_date": "2026-05-30T18:00:00.000Z",
+    "share_percentage_director": 2,
+    "share_percentage_foreign": 0.01,
+    "share_percentage_govt": 0,
+    "share_percentage_institute": 15.83,
+    "share_percentage_public": 82.16,
+    "short_term_loan_mn": 0,
+    "trading_started_at": "",
+    "updated_at": "2025-11-26T04:26:34.000Z",
+    "year_end": "31-Dec",
+    "face_value": 10,
+    "__v": 0,
+    "last_processed_at": "2026-06-26T16:12:00.953Z",
+    "trade_data": [
+        {
+            "d": "25-Jun-2026",
+            "c": 22.3,
+            "v": 1380093
+        },
+        {
+            "d": "24-Jun-2026",
+            "c": 22.3,
+            "v": 1630199
+        },
+        {
+            "d": "23-Jun-2026",
+            "c": 21.5,
+            "v": 645796
+        },
+        {
+            "d": "22-Jun-2026",
+            "c": 21.7,
+            "v": 1183581
+        },
+        {
+            "d": "21-Jun-2026",
+            "c": 22.6,
+            "v": 2326996
+        },
+        {
+            "d": "18-Jun-2026",
+            "c": 21,
+            "v": 1066921
+        },
+        {
+            "d": "17-Jun-2026",
+            "c": 20.3,
+            "v": 1000748
+        },
+        {
+            "d": "16-Jun-2026",
+            "c": 20.6,
+            "v": 1777781
+        },
+        {
+            "d": "15-Jun-2026",
+            "c": 20,
+            "v": 847324
+        },
+        {
+            "d": "14-Jun-2026",
+            "c": 20.7,
+            "v": 1874170
+        }
+    ]
+}

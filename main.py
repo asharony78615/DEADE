@@ -1,0 +1,2 @@
+"""DEADE application entry point."""
+
